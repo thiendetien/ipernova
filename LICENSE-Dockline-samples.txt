@@ -1,0 +1,5 @@
+These six sample WAV files may be used, modified and embedded in personal
+or commercial finished projects without attribution. Do not redistribute or
+resell the standalone sounds or a sound library containing them.
+These sample files are also included in the full Dockline pack.
+Created using procedural synthesis and Codex-assisted design/code.
